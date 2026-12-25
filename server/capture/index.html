@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/png" sizes="192x192" href="./capture-192.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="./capture-192.png">
+  <title>Quick Capture</title>
+  <link rel="stylesheet" href="/loam-app.css">
+  <script src="/loam-app.js"></script>
+  <style>/* style */</style>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="back" href="/"><span aria-hidden="true">‹</span> Loam</a>
+      <span class="destination">Quick Capture</span>
+    </header>
+    <h1>Capture</h1>
+    <p class="intro">A thought, straight to your inbox.</p>
+    <form novalidate>
+      <label for="thought">Your thought</label>
+      <div class="box" id="box">
+        <textarea id="thought" rows="3" dir="auto" maxlength="4000" autofocus
+          enterkeyhint="done" placeholder="Type or paste…"></textarea>
+        <ul class="tray" id="tray" aria-label="Images to save" hidden></ul>
+      </div>
+      <div class="row">
+        <button type="button" class="secondary" id="add-image" aria-expanded="false" aria-controls="image-choices">
+          <span aria-hidden="true">＋</span> Image
+        </button>
+        <button type="submit" class="primary" id="save" disabled><span aria-hidden="true">✓</span> Save</button>
+      </div>
+      <div class="choices" id="image-choices" role="group" aria-label="Add an image from" hidden>
+        <button type="button" data-pick="gallery">Gallery</button>
+        <button type="button" data-pick="camera" class="touch-only">Camera</button>
+        <button type="button" data-pick="files">Files</button>
+      </div>
+      <input type="file" id="pick-gallery" accept="image/*" multiple hidden>
+      <input type="file" id="pick-camera" accept="image/*" capture="environment" hidden>
+      <input type="file" id="pick-files" multiple hidden>
+      <p id="status" role="status" aria-atomic="true"></p>
+      <ul id="refusals" hidden></ul>
+    </form>
+    <details id="inbox">
+      <summary>Inbox</summary>
+      <p id="inbox-status" role="status"></p>
+      <ol id="entries"></ol>
+      <button id="older" type="button" class="secondary" hidden>Show older captures</button>
+    </details>
+    <noscript>Turn on JavaScript to save to your inbox.</noscript>
+  </main>
+  <script>/* script */</script>
+</body>
+</html>
