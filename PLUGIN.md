@@ -1,7 +1,8 @@
 ---
 id: quick-capture
 name: Quick Capture
-version: 0.1.0
+version: 0.1.1
+market: true
 api: 0
 kind: [app]
 default_on: false
