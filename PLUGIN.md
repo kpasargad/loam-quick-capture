@@ -1,8 +1,9 @@
 ---
 id: quick-capture
 name: Quick Capture
-version: 0.1.1
+version: 0.1.2
 market: true
+author: Loam community
 api: 0
 kind: [app]
 default_on: false
